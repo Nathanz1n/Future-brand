@@ -1,4 +1,5 @@
 FUTURE - Street Performance
+
 Bem-vindo ao repositório oficial da FUTURE, uma marca de streetwear inspirada pela força, pela estética gótica brutalista e pela superação constante.
 
 ⚡ Sobre o Projeto
@@ -22,7 +23,7 @@ index.html: Página principal de apresentação.
 
 🚀 Como Visualizar
 O projeto está hospedado e pode ser acessado diretamente pelo link:
-👉 [INSIRA AQUI O LINK DO SEU GITHUB PAGES]
+👉 https://nathanz1n.github.io/Future-brand/
 
 🛡 Manifesto
 Liberdade para se mover. Sem limites. Sem regras.

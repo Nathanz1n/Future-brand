@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FUTURE | Street Performance</title>
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts para uma tipografia moderna e robusta -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header / Navegação -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="future_logo.png" alt="FUTURE street performance" class="logo-img">
+                </a>
+            </div>
+            
+            <nav class="nav">
+                <ul class="nav-menu">
+                    <li><a href="#início" class="nav-link active">início</a></li>
+                    <li><a href="#mostruario" class="nav-link">Coleção</a></li>
+                    <li><a href="#sobre" class="nav-link">Manifesto</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+
+            <button class="menu-toggle" aria-label="Abrir Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section (Destaque Principal) -->
+    <section id="home" class="hero">
+        <div class="hero-content container">
+            <p class="hero-subtitle">STREET PERFORMANCE</p>
+            <h1 class="hero-title">LIBERDADE PARA SE MOVER.</h1>
+            <p class="hero-description">Sem limites. Sem regras. Sem fronteiras.</p>
+            <a href="#mostruario" class="btn-primary">Ver Mostruário</a>
+        </div>
+    </section>
+
+    <!-- Seção do Mostruário (Galeria de Produtos) -->
+    <section id="mostruario" class="products-section container">
+        <div class="section-header">
+            <h2 class="section-title">O Mostruário</h2>
+            <p class="section-subtitle">Conheça as aplicações e o drop exclusivo</p>
+        </div>
+
+        <!-- Filtros rápidos para interatividade -->
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="todos">Todos</button>
+            <button class="filter-btn" data-filter="vestuario">Vestuário</button>
+            <button class="filter-btn" data-filter="acessorios">Acessórios</button>
+        </div>
+
+        <!-- Grid de Itens do Mostruário -->
+        <div class="products-grid">
+            <!-- Item 1 -->
+            <div class="product-card" data-category="vestuario">
+                <div class="product-image">
+                    <!-- Substitua o src pela imagem real do óculos posteriormentente -->
+                    <div class="placeholder-img" style="background-image: url('Camisa_oversized.png');"></div>
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Drop 01 / Essencials</span>
+                    <h3 class="product-name">Camisa Oversized Future</h3>
+                    <p class="product-desc">Corte largo com caimento estruturado em algodão de alta gramatura. Traz o monograma "F" discreto no peito e uma estampa conceitual robusta cobrindo as costas.</p>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="product-card" data-category="vestuario">
+                <div class="product-image">
+                    <div class="placeholder-img" style="background-image: url('Calca_future_flame.png');"></div>
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Drop 01 / Flame</span>
+                    <h3 class="product-name">Calça Future Flame</h3>
+                    <p class="product-desc">Corte streetwear robusto, desenvolvida para o máximo conforto e estilo. </p>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="product-card" data-category="acessorios">
+                <div class="product-image">
+                    <div class="placeholder-img" style="background-image: url('Touca_future.png');"></div>
+                </div>
+                <div class="product-info">
+                    <span class="product-tag">Drop 01 / Essentials</span>
+                    <h3 class="product-name">Gorro Future</h3>
+                    <p class="product-desc">Estruturado em tecido premium respirável e logo frontal bordada em alto relevo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Manifesto / Sobre -->
+    <section id="sobre" class="about-section">
+        <div class="container about-container">
+            <div class="about-content">
+                <h2 class="section-title">MANIFESTO FUTURE</h2>
+                <p>Nascida para conectar a estética urbana com a alta performance. Nossas peças carregam a identidade do movimento constante, combinando materiais técnicos, cortes anatômicos e um design agressivo feito para resistir às ruas e aos treinos mais intensos.</p>
+                <div class="manifesto-tags">
+                    <span>#SemLimites</span>
+                    <span>#SemRegras</span>
+                    <span>#SemFronteiras</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé / Contato -->
+    <footer id="contato" class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <h2>FUTURE</h2>
+                <p>Street Performance</p>
+            </div>
+            <div class="footer-links">
+                <h3>Onde nos encontrar</h3>
+                <p>Para parcerias, lookbooks ou representação comercial:</p>
+                <a href="mailto:contato@futurestreet.com" class="footer-email">contato@futurestreet.com</a>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 FUTURE Street Performance. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JS Link -->
+    <script src="script.js"></script>
+</body>
+</html>
